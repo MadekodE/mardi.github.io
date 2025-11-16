@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliothèque en Ligne</title>
+    <link rel="stylesheet" href="css_style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">📚 MaBibliothèque</div>
+            <ul>
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="wishlist.php">Ma Liste</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Bienvenue à la Bibliothèque en Ligne</h1>
+            <p>Découvrez notre vaste collection de livres et gérez votre liste de lecture</p>
+        </section>
+
+        <section class="search-section">
+            <h2>Rechercher un livre</h2>
+            <form action="results.php" method="GET" class="search-form">
+                <input type="text" name="query" placeholder="Rechercher par titre ou auteur..." required>
+                <button type="submit">🔍 Rechercher</button>
+            </form>
+			<p style="text-align: center; color: #27ae60; font-size: 0.9rem; margin-top: 0.5rem;">
+    ♻️ Recherche éco-conçue avec pagination
+			</p>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h3>📖 Catalogue Complet</h3>
+                <p>Parcourez notre collection de milliers de livres</p>
+            </div>
+            <div class="feature-card">
+                <h3>❤️ Liste de Lecture</h3>
+                <p>Créez et gérez votre liste de livres préférés</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Recherche Avancée</h3>
+                <p>Trouvez facilement les livres qui vous intéressent</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Bibliothèque en Ligne. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
